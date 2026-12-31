@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a16"><title>SNAP 2027</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="eyebrow">PROYECTO SNAP · ARGENTINA</div>
+    <h1>SNAP<span>2027</span></h1>
+    <p id="subtitle">EL UNIVERSO ESPERA...</p>
+    <section id="countdown" class="countdown" aria-live="off">
+      <div><strong id="hours">00</strong><small>HORAS</small></div><b>:</b>
+      <div><strong id="minutes">00</strong><small>MINUTOS</small></div><b>:</b>
+      <div><strong id="seconds">00</strong><small>SEGUNDOS</small></div>
+    </section>
+    <section id="snap" class="snap hidden" aria-live="polite">
+      <div class="flash"></div><div class="hero">🦾</div>
+      <div class="snap-word">SNAP!</div><h2>YO SOY IRON MAN.</h2>
+      <p>Y el año nuevo acaba de comenzar.</p>
+    </section>
+    <button id="manual" type="button">🫰 HACER EL CHASQUIDO</button>
+    <p class="hint">Atajo: <kbd>Ctrl</kbd> + <kbd>A</kbd></p>
+    <footer>Cuenta regresiva a las 00:00 · Hora de Argentina (UTC−3)</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
